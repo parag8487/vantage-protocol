@@ -3,16 +3,6 @@
 
 Welcome to the **Vantage Protocol**, a next-generation SaaS platform built to seamlessly blend recurring subscription management with high-end, transparent, and algorithmic monthly charitable draws. Designed with a 'Luxury Hero' aesthetic, it caters to elite subscribers while giving back to impactful global charities.
 
-## 🚀 Production Credentials
-To access the fully featured Operator Dashboard, use the following secure credentials:
-- **Email:** `admin@vantage.golf`
-- **Access Key:** `999999`
-
-> **Note on Deployed Environments (Vercel / Supabase):** 
-> Yes, these credentials and the entire administrative suite will work flawlessly on your deployed application. Production environments run native Linux containers where the standard Prisma binaries connect directly to your live Supabase Ledger. The platform is architected to scale automatically without local hardware constraints.
-
----
-
 ## 💎 Core Architecture & Features
 
 ### 1. Subscription & Payment Gateway (Stripe)
