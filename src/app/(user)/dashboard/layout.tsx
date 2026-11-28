@@ -34,16 +34,11 @@ export default function DashboardLayout({ children }: { children: ReactNode }) {
         if (user?.user_metadata?.first_name) {
             setUserInitials(`${user.user_metadata.first_name[0]}${user.user_metadata.last_name?.[0] || ''}`.toUpperCase())
         } else {
-            const isDemo = typeof window !== 'undefined' && document.cookie.includes('vantage-demo-session');
-            if (isDemo || user?.id?.startsWith('demo_')) {
-                setUserInitials("AT")
-            } else {
-                setUserInitials("JD")
-            }
+            setUserInitials("JD")
         }
     }, [user])
 
-    // Vantage Demo Protocol: Prevent hydration flicker by ensuring server-client parity on first pass
+    // Prevent hydration flicker by ensuring server-client parity on first pass
     const displayInitials = mounted ? userInitials : "JD"
 
 
